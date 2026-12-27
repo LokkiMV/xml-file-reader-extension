@@ -1,0 +1,53 @@
+# Troubleshooting XML File Reader
+
+[Overview](../README.md) · [User guide](guide.md) · [Get help](../SUPPORT.md)
+
+## Why is the tree paused?
+
+When a change breaks the XML, **Source** stays editable. The last valid tree may stay visible with **Tree view paused**. You cannot edit that snapshot. A document that starts out invalid may have no tree yet.
+
+Check the reported line and column when available. Look just before the reported position for an unclosed tag, a missing quote or a bare `&`. Once the source parses again, the tree updates. [Try a broken example](../examples/README.md#repair-a-missing-end-tag).
+
+## Can I open a file with a DOCTYPE?
+
+This version rejects documents with a DOCTYPE declaration and does not resolve external entities. If you control the export, ask for a self-contained copy without a DTD. Simply deleting the declaration may break entity references.
+
+## Can I use XML File Reader as an XSD validator?
+
+The editor checks whether it can parse the XML. A **Valid XML** indicator does not establish that the document follows a particular schema or business rule. SVG, XSLT and other XML formats are inspected as markup.
+
+## How large can my file be?
+
+Local XML files of **10 MiB** were tested on Windows with many elements, deep nesting, long lines and long text. The tests included editing, undo, download and reopening, with one and two editor tabs. Performance depends on your machine and document structure. Very long lines may appear in sections.
+
+The current local file picker rejects files larger than **50 MiB**. A file close to that threshold can grow beyond it after editing or formatting. Its downloaded copy may then be too large to reopen. Keep the original and allow room for changes.
+
+Large pages have a separate constraint. Chrome has to load the page and make its content available before the extension can read it. If that fails, use the local file.
+
+## Why did a price search find the wrong product?
+
+Multiple products can share a price. Search by an identifier such as `BLUE-M` first, then edit the price under that product. For an exact tag or escaped character sequence, switch the search filter to **Source**.
+
+## Why did my shortcut open DevTools?
+
+Chrome can use **Ctrl + Shift + C** for its element inspector. To copy an entire XML node, right-click the row or use **Shift + F10** and choose **Copy XML**. In the tree, **Ctrl / ⌘ + C** copies the value when available.
+
+## Why does the editor offer UTF-8?
+
+The original encoding may be unable to represent a new character. For example, a legacy single-byte encoding may not support an emoji. Cancel to review your change, or confirm UTF-8 and check that the receiving system accepts it.
+
+The editor supports writing UTF-8, UTF-16LE, UTF-16BE, Windows-1251 and ISO-8859-1. A file that can be read in another encoding may need to be exported as UTF-8.
+
+## Why am I still warned about unsaved edits?
+
+Chrome can start a download even if you later cancel it. [Verify the saved file](guide.md#download-and-verify-a-copy) to confirm that its bytes match the current version. If you edited the document after downloading, save a fresh copy first.
+
+## Can I recover a draft after closing the tab?
+
+Recovery is intended for reloading an open tab. Wait for **Recovery pending** to clear before reloading. Closing the tab schedules its draft for removal. Download important work before closing, clearing browser data or removing the extension.
+
+## Can I use the editor offline?
+
+Yes. Open a file on your computer, paste XML or create a document. Access to an online feed, GitHub support or other websites may require a connection. See [what is stored locally](../PRIVACY.md).
+
+Still stuck? [Report a problem with a small, invented example](../SUPPORT.md).

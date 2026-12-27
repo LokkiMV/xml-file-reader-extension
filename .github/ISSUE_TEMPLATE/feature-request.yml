@@ -1,0 +1,35 @@
+name: Suggest a feature
+description: Describe a task you would like to make easier in XML File Reader.
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report will be public.** Use invented examples or the [sample XML files](https://github.com/LokkiMV/xml-file-reader-extension/tree/main/examples). Leave out private documents, personal details, file paths, access links, credentials and confidential security information.
+  - type: textarea
+    id: task
+    attributes:
+      label: What are you trying to do?
+      description: Tell us what you work with and where you get stuck.
+      placeholder: I compare two versions of a supplier catalog every Friday.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would a good result look like?
+      placeholder: I would like to see which prices changed for the same SKU.
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: How do you handle this today?
+      description: A short description of the current steps is enough.
+  - type: checkboxes
+    id: public-report
+    attributes:
+      label: Before posting
+      options:
+        - label: I checked that this public issue contains no private or sensitive data.
+          required: true

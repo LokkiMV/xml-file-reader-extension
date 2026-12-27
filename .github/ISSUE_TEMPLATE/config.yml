@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read the user guide
+    url: https://github.com/LokkiMV/xml-file-reader-extension/blob/main/docs/guide.md
+    about: Open, search, edit and verify an XML copy.
+  - name: Troubleshoot a problem
+    url: https://github.com/LokkiMV/xml-file-reader-extension/blob/main/docs/faq.md
+    about: Check file size, encoding, paused trees and keyboard shortcuts.

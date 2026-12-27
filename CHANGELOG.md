@@ -1,0 +1,28 @@
+# XML File Reader changelog
+
+[Overview](README.md) · [User guide](docs/guide.md) · [Report a problem](SUPPORT.md)
+
+## 0.1.0 · Pre-release
+
+This preview is in testing. It has not been published to the Chrome Web Store.
+
+### Reading XML
+
+- Open local files, drag and drop, paste text or start with a built-in catalog.
+- Inspect a page that Chrome exposes as XML, including RSS feeds and sitemaps.
+- Switch between Table and Outline, adjust the split view and follow the selected node in the source.
+- Choose light, dark or system appearance.
+
+### Editing and saving
+
+- Search by structure or literal source, replace matches and undo a batch.
+- Edit simple values in the tree or change markup in the source.
+- Format on demand, repair invalid XML and use one undo history across both views.
+- Download a separate copy and verify it against the current document.
+
+### Current limits
+
+- A page copy may differ from the original response. Open the saved file if encoding and original layout matter.
+- Large documents can take longer to open, format or restore. See [file size guidance](docs/faq.md#how-large-can-my-file-be).
+- Closing a tab removes its temporary draft. Download important work first.
+- Chrome can reserve some keyboard shortcuts. Use the node menu for **Copy XML**.

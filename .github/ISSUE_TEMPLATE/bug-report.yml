@@ -1,0 +1,49 @@
+name: Report a bug
+description: Tell us what went wrong when you opened, edited or downloaded XML.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report will be public.** Use invented examples or the [sample XML files](https://github.com/LokkiMV/xml-file-reader-extension/tree/main/examples). Leave out private documents, personal details, file paths, access links, credentials and confidential security information.
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce this?
+      description: Include the input method and view. Mention a sample filename or give a small invented example.
+      placeholder: |
+        1. Open the sample catalog.xml in Table view.
+        2. Search for BLUE-M.
+        3. Edit the price and choose Download.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Mention whether the downloaded copy was correct and how often the issue occurs.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system, Chrome version and XML File Reader version
+      placeholder: Windows 11, Chrome 159, XML File Reader 0.1.0
+  - type: input
+    id: size
+    attributes:
+      label: Approximate size and structure, if relevant
+      placeholder: 2 MiB, one long line with many repeated elements
+  - type: checkboxes
+    id: public-report
+    attributes:
+      label: Before posting
+      options:
+        - label: I checked that this public issue contains no private or sensitive data.
+          required: true

@@ -1,0 +1,22 @@
+name: Ask a privacy question
+description: Ask a general question about local data, permissions or recovery.
+title: "[Privacy] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read the [privacy policy](https://github.com/LokkiMV/xml-file-reader-extension/blob/main/PRIVACY.md) first. **This form is public.** Do not include personal data, private files, URLs, credentials or sensitive security details.
+  - type: textarea
+    id: question
+    attributes:
+      label: What would you like to understand?
+      placeholder: What happens to a local recovery draft when I close the editor tab?
+    validations:
+      required: true
+  - type: checkboxes
+    id: public-report
+    attributes:
+      label: Before posting
+      options:
+        - label: I checked that this public issue contains no private or sensitive data.
+          required: true
