@@ -1,6 +1,6 @@
 # XML File Reader
 
-**An XML viewer and editor for desktop Chrome.** Find a product by SKU, check its price against the source and download a corrected copy. Your local files stay in the browser, even when you work offline.
+**An XML viewer and editor for desktop Chrome.** Find a product by SKU, check its price against the source and download a corrected copy. You can work offline. The extension processes your XML on your device.
 
 [Quick start](#try-it-with-a-sample-catalog) · [User guide](docs/guide.md) · [Troubleshooting](docs/faq.md) · [Privacy](PRIVACY.md) · [Support](SUPPORT.md)
 
@@ -9,11 +9,11 @@
   <img src="images/editor-light.png" alt="XML File Reader in split view. The selected Trail Backpack price of 89.00 in the tree is highlighted on line 6 of the XML source.">
 </picture>
 
-**Availability** · Pre-release testing. This repository hosts the documentation, sample files and support forms. The Chrome Web Store listing is pending.
+**Availability** · Version 1.0.0 is in pre-release testing. This repository hosts the documentation, sample files and support forms. The extension is not yet available in the Chrome Web Store.
 
 ## Try it with a sample catalog
 
-Once you have the extension, open its popup and choose **Try an example**. The screenshot above shows the first product in that catalog.
+The welcome tab offers optional pinning instructions. Open XML File Reader from the Extensions menu or toolbar. Review the local processing notice and choose **Agree and continue** if you agree. In the popup, choose **Try an example**. The screenshot above shows the first product in that catalog.
 
 1. Type `TR-001` in **Find in XML** and press **Enter**. Check that the product is the Trail Backpack.
 2. Double-click its **price** value, change `89.00` to `94.00` and press **Enter**. The currency should still read `USD`.
@@ -21,6 +21,8 @@ Once you have the extension, open its popup and choose **Try an example**. The s
 4. Choose **Download**, then **Verify copy…** and select the file Chrome saved.
 
 For your own data, choose **Open XML File**, drop a file into the editor or use **Paste XML**. No account is required to edit a document.
+
+**Before reloading, closing or updating**, finish edits in each tab, [download and verify a separate copy](docs/guide.md#download-and-verify-a-copy). Your work stays in memory. A confirmed reload clears it. A crash or an update may give you no warning. [Session limits](docs/faq.md#can-i-recover-a-draft-after-closing-the-tab)
 
 ## What you can do
 

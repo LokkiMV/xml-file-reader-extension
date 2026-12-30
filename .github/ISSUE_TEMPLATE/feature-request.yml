@@ -1,5 +1,5 @@
 name: Suggest a feature
-description: Describe a task you would like to make easier in XML File Reader.
+description: Tell us which step in your XML workflow you would like to simplify.
 title: "[Feature] "
 body:
   - type: markdown
