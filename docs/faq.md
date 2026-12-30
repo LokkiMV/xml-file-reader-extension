@@ -18,11 +18,11 @@ The editor checks whether it can parse the XML. A **Valid XML** indicator does n
 
 ## How large can my file be?
 
-Local XML files of **10 MiB** were tested on Windows with many elements, deep nesting, long lines and long text. The tests included editing, undo, download and reopening, with one and two editor tabs. Performance depends on your machine and document structure. Very long lines may appear in sections.
+A 10 MiB document with a long text value was tested on Windows. Performance depends on your machine and document structure. Very long lines may appear in sections.
 
-The current local file picker rejects files larger than **50 MiB**. A file close to that threshold can grow beyond it after editing or formatting. Its downloaded copy may then be too large to reopen. Keep the original and allow room for changes.
+The editor rejects local files larger than **50 MiB**, including files you drag into the editor. A file close to that threshold can grow beyond it after editing or formatting. Its downloaded copy may then be too large to reopen. Keep the original and allow room for changes.
 
-Large pages have a separate constraint. Chrome has to load the page and make its content available before the extension can read it. If that fails, use the local file.
+A reconstructed DOM copy has a separate limit of 16,777,216 UTF-16 code units, not bytes. Chrome has to load the page and make its content available before the extension can read it. If that fails, use the local file.
 
 ## Why did a price search find the wrong product?
 
@@ -44,7 +44,11 @@ Chrome can start a download even if you later cancel it. [Verify the saved file]
 
 ## Can I recover a draft after closing the tab?
 
-Recovery is intended for reloading an open tab. Wait for **Recovery pending** to clear before reloading. Closing the tab schedules its draft for removal. Download important work before closing, clearing browser data or removing the extension.
+No. Documents and edits stay in memory only while the editor is open. A confirmed reload starts empty. Chrome may warn before leaving with unverified changes, including unfinished input. A crash, an update or a lack of prior interaction can prevent that warning. Cancel to keep working or [download and verify a copy](guide.md#download-and-verify-a-copy) before leaving.
+
+## What should I do before an update?
+
+Finish pending edits in every tab. Choose **Download**, save a separate file and use **Verify copy…**. Only then close the editor. Chrome can close editor tabs when you reload or replace an unpacked extension. Reopen the saved files after the update. Keep verified copies during normal use too. Never rely on an update preserving unsaved work.
 
 ## Can I use the editor offline?
 

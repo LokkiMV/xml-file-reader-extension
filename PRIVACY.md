@@ -1,6 +1,6 @@
 # XML File Reader privacy policy
 
-**Last updated December 27, 2026** · Applies to the XML File Reader extension for desktop Chrome, version 0.1.0.
+**Last updated December 29, 2026** · Applies to the XML File Reader extension for desktop Chrome, version 1.0.0.
 
 XML File Reader lets you read, edit and export XML in your browser. The extension processes your documents on your device. It does not upload them to the developer, an analytics provider or another processing service. You can work with local files offline without an account.
 
@@ -14,35 +14,39 @@ XML File Reader lets you read, edit and export XML in your browser. The extensio
 | A downloaded file you select for verification | Compare the selected bytes locally with the last exported copy. |
 | Display and editing preferences | Remember your theme, layout, indentation and other settings. |
 
-The editor can display the document name in the tab title. Be mindful of this when sharing your screen.
+## Your choice
 
-## Browser permissions
+Review the notice before working with a document. Choose **Agree and continue** to allow local processing or **Decline** to stop. **Review choice** lets you reconsider. Withdraw in **Settings → Privacy** to pause access. Withdrawal does not erase work already open. Save a verified copy before leaving. A new version of the consent terms requires a new choice.
 
-- **activeTab** gives temporary access to the tab you invoke the extension on. Opening an editor from the popup can check the current page address to identify the source.
-- **scripting** lets the extension check the active document and read accessible content when you request a page copy.
-- **contextMenus** adds the command for opening the current page in the editor.
+If preferences are unavailable, you can agree for the current editor tab only. When opening multiple files from that editor, each new tab needs its own agreement within one minute. Until then, the sending editor holds the file. A temporary local channel delivers it once to its intended editor. Declining, withdrawing, closing or timing out stops a pending transfer.
 
-The extension does not request persistent access to all websites or permission to monitor your download history. It does not automatically open every XML page you visit.
+## Page access and browser permissions
 
-## Local storage and deletion
+Opening the popup or choosing **Open editor** does not check the page address or read the page. Chrome supplies tab and menu context when you invoke a menu command. If a saved choice cannot be confirmed, the command opens a local explanation. Return to the source and repeat the command after agreeing. No import starts automatically from that prompt.
 
-The extension uses browser session storage and IndexedDB for temporary recovery. A record can contain the file name, original document, encoding, current edits, an unfinished field value, source type, verification state and identifiers that keep tabs separate. Reloading an open tab can restore this information.
+- **activeTab** gives temporary access to the source tab for an explicit **Open Current Page** or context menu import. The extension checks the HTTP or HTTPS address and uses temporary tab and document identifiers to target that document. It does not read your browsing history.
+- **scripting** runs packaged functions to check the source and read accessible text or reconstruct XML from the page. The copy can differ from the original. Changing the document, even at the same address, can stop the import.
+- **contextMenus** adds a page and selection command that reads the whole accessible document, even if you select only part of it.
 
-Closing an editor tab triggers cleanup of its recovery data. After an interruption or a failed cleanup, records can remain until a later extension startup or cleanup pass. Recovery is temporary and may fail if browser storage is unavailable. Download work you want to keep before leaving the editor.
+The extension does not repeat the page request, ask for permanent access to all sites or collect usage metrics.
 
-Preferences are stored locally across sessions. To remove the extension and its local settings, first save your work, then remove XML File Reader through Chrome’s extension manager. Files you downloaded and text you copied are under your control outside the extension. Delete those separately if needed.
+## Retention and controls
 
-## Optional usage metrics
+The editor keeps file data, names, unfinished input, search terms, changes and undo history in memory. It does not write new recovery copies to the browser profile. Reloading, navigating away, closing a tab, an update or a crash can discard work. Chrome may omit warnings, especially without prior interaction or on forced closure. [Download and verify a separate copy](docs/guide.md#download-and-verify-a-copy) before leaving. A new edit requires a new check.
 
-**Allow anonymous usage metrics** is off by default under **Settings → Privacy**. This version has no external analytics service. Turning the option on allows local usage events such as opening a document, making an edit or starting a download. These may include a size range, elapsed time or an error category. The extension stores a start timestamp and a day marker locally to distinguish first and later use.
+To avoid reopening the welcome page, the extension creates an empty cache named `reader-welcome` in the browser profile. It contains no requests, responses, documents, identifiers or timestamps. It is separate from your consent and can remain until Chrome clears extension data or you uninstall the extension.
 
-The events exclude document contents, filenames, URLs, clipboard text, search terms and raw error messages. Turning the option off removes the local timing markers. Editing works with the option off.
+The browser profile can retain interface preferences and the consent version across sessions. Withdraw to remove the saved choice. If storage blocks removal, save your work first and clear the extension’s local data using browser controls. Files you downloaded and clipboard history are managed separately by your browser or operating system.
+
+Older builds may have left temporary documents in browser storage. Before updating, save and verify every open document. This version does not reopen those drafts. It attempts to remove the current tab’s old journal, obsolete metrics markers and the known legacy database. Live tabs, blocked connections or unavailable storage can delay or prevent cleanup. There is no guaranteed deletion time or secure erasure.
 
 ## Network access and sharing
 
-- The extension does not sell personal data, use document contents for advertising or share your XML with third parties. It does not fetch external entities referenced by your XML.
-- Opening a website in Chrome contacts that site. The extension normally reads the page Chrome already has. A separate **Request again** action is limited to a designated local test endpoint and requires confirmation.
-- Visiting this repository or submitting feedback connects you to GitHub. GitHub handles those visits and submissions under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Public issues and their attachments are visible to others. The extension does not automatically attach your document to a report.
+Local editing works offline. On first installation the extension opens a local guide in a background tab without contacting a demo site. The guide checks whether the icon is on the toolbar to show the right instructions. It does not save or transmit that status. Viewing the guide does not grant consent. Visiting a separate website voluntarily may expose your IP address and request details to its host. Help, policy and support links open GitHub, which processes requests under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Public issues and attachments may be visible to anyone. Use invented examples only. The extension does not sell user data or send documents to the maintainer.
+
+## Limited Use
+
+XML File Reader complies with the Chrome Web Store User Data Policy, including its [Limited Use requirements](https://developer.chrome.com/docs/webstore/program-policies/limited-use), when using or transferring information received from Google APIs. The extension uses page data only to open and work with the document you request. It does not provide that data to people for review or use it for advertising, credit scoring or lending decisions.
 
 ## Questions and changes
 

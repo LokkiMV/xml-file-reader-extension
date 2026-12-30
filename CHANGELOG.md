@@ -2,6 +2,18 @@
 
 [Overview](README.md) · [User guide](docs/guide.md) · [Report a problem](SUPPORT.md)
 
+## 1.0.0 · Release candidate
+
+- A local welcome tab shows how to pin the extension or try the sample catalog. Pinning is optional.
+
+- Review local processing before opening a document. Decline, reconsider or withdraw in Settings → Privacy. When preferences are unavailable, consent applies to one tab.
+- Work stays in the open tab’s memory. F5, closing, updating or a crash can discard changes. Chrome may skip its warning without prior interaction or on forced closure. Use Download and Verify copy before leaving. Verify again after any edit.
+- Only an explicit page import checks the address and reads the whole accessible document. There is no repeat request or usage tracking.
+
+- Open the guide, privacy policy and feedback forms from Quick guide.
+- Use the node menu or Shift + F10 for Copy XML. Chrome can keep its inspector shortcuts.
+- No new permissions. Download and verify edits before replacing an unpacked installation.
+
 ## 0.1.0 · Pre-release
 
 This preview is in testing. It has not been published to the Chrome Web Store.

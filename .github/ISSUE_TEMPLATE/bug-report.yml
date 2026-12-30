@@ -34,7 +34,7 @@ body:
     id: environment
     attributes:
       label: Operating system, Chrome version and XML File Reader version
-      placeholder: Windows 11, Chrome 159, XML File Reader 0.1.0
+      placeholder: Windows 11, Chrome 159, XML File Reader 1.0.0
   - type: input
     id: size
     attributes:

@@ -17,12 +17,12 @@ You can read the documentation without signing in. GitHub requires an account to
 
 ## Before reporting a bug
 
-1. Save a separate copy of any work you need. Closing an editor tab can clear its recovery record.
+1. Finish edits in every tab, download a separate copy and use **Verify copy…** before restarting Chrome or updating XML File Reader. Reloading or closing an editor clears its document.
 2. [Search existing reports](https://github.com/LokkiMV/xml-file-reader-extension/issues?q=is%3Aissue) for the action or message you saw.
 3. Try the same steps on a small example. If the problem only happens with large files, report the approximate size and structure.
 4. Note your Chrome version, operating system and extension version. Chrome shows the extension version under **Extensions → Manage Extensions → XML File Reader → Details**.
 
-A useful report might say “In Outline view, I searched for BLUE-M in the sample catalog. After I changed its price, the first product was selected instead.” Include what you expected and whether the downloaded copy was correct.
+A useful report might say “In Outline view, I searched for BLUE-M in the sample catalog. After I changed its price, the first product was selected instead.” Include what you expected and whether the downloaded copy was correct. For lost edits, mention any reload, restart or update, whether Chrome warned you and whether you verified a copy.
 
 ## Feature requests
 
