@@ -2,6 +2,12 @@
 
 [Overview](README.md) · [User guide](docs/guide.md) · [Report a problem](SUPPORT.md)
 
+## 1.0.0.3 · Release candidate
+
+- Localize the name and description for 24 locales. The editor remains in English.
+- New installs can check our HTTPS guide before editor consent and can open it in the same background tab. This requires access to www.xmlfilereader.com. Review [network details](PRIVACY.md#network-access-and-sharing) before installing.
+- Stop pending navigation on interaction and offer Offline guide from the popup without another check. Updates do not open the guide.
+
 ## 1.0.0 · Release candidate
 
 - A local welcome tab shows how to pin the extension or try the sample catalog. Pinning is optional.

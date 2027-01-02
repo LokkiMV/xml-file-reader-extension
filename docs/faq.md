@@ -50,6 +50,14 @@ No. Documents and edits stay in memory only while the editor is open. A confirme
 
 Finish pending edits in every tab. Choose **Download**, save a separate file and use **Verify copy…**. Only then close the editor. Chrome can close editor tabs when you reload or replace an unpacked extension. Reopen the saved files after the update. Keep verified copies during normal use too. Never rely on an update preserving unsaved work.
 
+## Why did the browser contact the website?
+
+New installations can check the guide automatically before you choose whether to process XML. This can send your IP address and request headers to the site operator and MassiveGRID. Updates do not open the guide. See [Network access and sharing](../PRIVACY.md#network-access-and-sharing). Use **Offline guide** in the popup before deciding, after declining or after saving your choice. If Chrome cannot save consent and the button disappears, reopen the popup. Chrome can retry the original navigation or follow a redirect. A missing guide does not prevent local editing. If extension storage is blocked, the guide may be skipped to avoid repeated opening.
+
+## Why is the editor in English?
+
+Chrome can display a localized extension name and summary. The editor and guide use English.
+
 ## Can I use the editor offline?
 
 Yes. Open a file on your computer, paste XML or create a document. Access to an online feed, GitHub support or other websites may require a connection. See [what is stored locally](../PRIVACY.md).

@@ -9,11 +9,13 @@
   <img src="images/editor-light.png" alt="XML File Reader in split view. The selected Trail Backpack price of 89.00 in the tree is highlighted on line 6 of the XML source.">
 </picture>
 
-**Availability** · Version 1.0.0 is in pre-release testing. This repository hosts the documentation, sample files and support forms. The extension is not yet available in the Chrome Web Store.
+**Availability** · Version 1.0.0.3 is a release candidate. This repository hosts the documentation, sample files and support forms. The extension is not yet available in the Chrome Web Store. Its name and description are available in 24 languages and regional variants. The editor is in English.
 
 ## Try it with a sample catalog
 
-The welcome tab offers optional pinning instructions. Open XML File Reader from the Extensions menu or toolbar. Review the local processing notice and choose **Agree and continue** if you agree. In the popup, choose **Try an example**. The screenshot above shows the first product in that catalog.
+On first install, Chrome may automatically check the online guide before you make a local processing choice. This can send your IP address and request headers to the site operator and our host, MassiveGRID. When available, the guide opens at https://www.xmlfilereader.com/demo/. Offline, the built-in guide offers the same steps. If loading fails, choose **Offline guide** in the popup. Pinning is optional. See [Network access and sharing](PRIVACY.md#network-access-and-sharing).
+
+Open XML File Reader from the Extensions menu or toolbar. Review the local processing notice and choose **Agree and continue** if you agree. In the popup, choose **Try an example**. The screenshot above shows the first product in that catalog.
 
 1. Type `TR-001` in **Find in XML** and press **Enter**. Check that the product is the Trail Backpack.
 2. Double-click its **price** value, change `89.00` to `94.00` and press **Enter**. The currency should still read `USD`.

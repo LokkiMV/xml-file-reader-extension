@@ -4,9 +4,11 @@
 
 ## Open an XML file
 
-After installation, look for a welcome tab in the background. **Pin** shows how to keep the icon on the toolbar. **Usage** walks you through the built-in catalog. You can switch between them or close the tab. Pinning is optional.
+On first installation, look for a background tab. Chrome can automatically [check the online guide](../PRIVACY.md#network-access-and-sharing) before editor consent. Only the first check compares page content. Chrome may retry navigation and a later response can change or redirect elsewhere. If it opens, switch between instructions manually. When offline or if the check fails, the built-in guide can select a starting view based on toolbar status.
 
-Open XML File Reader from Chrome’s Extensions menu or its toolbar icon. Review the local processing notice first. **Decline** stops access. Use **Review choice** to reconsider or **Agree and continue** to start. Withdraw in **Settings → Privacy**. Keep a [verified copy](#download-and-verify-a-copy) before leaving. The open tab holds your work in memory.
+If navigation fails, Chrome’s Back button may skip the local page. Choose **Extensions → XML File Reader → Offline guide**. The older popup image below does not show this command. If consent applies to a single tab, reopen the popup to find it. Choosing **Offline guide** opens a separate local tab without another check or a processing decision and keeps your current tab intact. **Pin** shows how to keep the icon on the toolbar. **Usage** walks you through the built-in catalog. You can switch between them or close the tab. Pinning is optional.
+
+Open XML File Reader from Chrome’s Extensions menu or its toolbar icon. Review the local processing notice first. **Decline** stops XML access. It cannot reverse a guide request. Use **Review choice** to reconsider or **Agree and continue** to start. Withdraw in **Settings → Privacy**. Keep a [verified copy](#download-and-verify-a-copy) before leaving. The open tab holds your work in memory.
 
 If Chrome cannot save your choice, open the editor from the notice and agree in that tab. When selecting or dropping multiple files in the editor, agree separately in each new tab within one minute. If you decline or time runs out, select the file again. Dropping a file over an existing document opens another editor.
 
