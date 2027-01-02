@@ -1,8 +1,10 @@
 # XML File Reader privacy policy
 
-**Last updated December 29, 2026** · Applies to the XML File Reader extension for desktop Chrome, version 1.0.0.
+**Last updated January 2, 2027** · Applies to the XML File Reader extension for desktop Chrome, release candidate 1.0.0.3.
 
 XML File Reader lets you read, edit and export XML in your browser. The extension processes your documents on your device. It does not upload them to the developer, an analytics provider or another processing service. You can work with local files offline without an account.
+
+**Before you install** · On first installation, Chrome may automatically contact our [online guide](https://www.xmlfilereader.com/demo/) before you choose whether to process XML. The site operator and hosting provider MassiveGRID can receive your IP address and request headers. Read [Network access and sharing](#network-access-and-sharing) below.
 
 ## Information the extension uses
 
@@ -28,7 +30,7 @@ Opening the popup or choosing **Open editor** does not check the page address or
 - **scripting** runs packaged functions to check the source and read accessible text or reconstruct XML from the page. The copy can differ from the original. Changing the document, even at the same address, can stop the import.
 - **contextMenus** adds a page and selection command that reads the whole accessible document, even if you select only part of it.
 
-The extension does not repeat the page request, ask for permanent access to all sites or collect usage metrics.
+The extension does not repeat the source page request during XML import, ask for permanent access to all sites or collect usage metrics.
 
 ## Retention and controls
 
@@ -42,7 +44,17 @@ Older builds may have left temporary documents in browser storage. Before updati
 
 ## Network access and sharing
 
-Local editing works offline. On first installation the extension opens a local guide in a background tab without contacting a demo site. The guide checks whether the icon is on the toolbar to show the right instructions. It does not save or transmit that status. Viewing the guide does not grant consent. Visiting a separate website voluntarily may expose your IP address and request details to its host. Help, policy and support links open GitHub, which processes requests under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Public issues and attachments may be visible to anyone. Use invented examples only. The extension does not sell user data or send documents to the maintainer.
+Local editing works offline. On a new installation, before you interact with the editor or choose whether to process XML, the extension tries to open one background tab with a built-in guide. It skips this step if the welcome cache already exists or cannot be checked or created. Updates do not open this tab. Unless the browser reports that it is offline, the extension can automatically request https://www.xmlfilereader.com/demo/ to check that the guide is available. The check omits credentials and the referrer, refuses redirects and compares the HTML with the packaged guide. Site access covers this HTTPS host. Chrome does not limit the permission to one path. The extension uses it only to check the guide.
+
+If the check succeeds within one second of installation handling and you have not started using the guide, the same tab navigates to that address. Chrome then requests the page again, may automatically retry failed requests and can load its style sheet, script, images and font.
+
+This normal website visit follows browser settings for cookies, history and caching. If the check fails, the built-in guide stays open. Only the initial check verifies the HTML. A later response may differ (including a login page), redirect to another host that receives your IP address and browser headers, or fail. Interacting with the built-in guide while waiting for response headers stops the pending navigation.
+
+Browser Back may skip that guide. If your choice could not be saved, reopen the popup. Choose Offline guide in the extension popup to open a local tab without another check. Chrome may still retry the original tab. The guide does not grant permission to process XML. Only the built-in guide checks whether the icon is pinned. The extension does not send that status, XML, file names, source addresses, search terms, user IDs or installation IDs with these requests. There are no analytics or tracking parameters.
+
+To deliver and protect the guide, the site operator and hosting provider MassiveGRID can receive your IP address, request time and path, and browser headers such as language and user agent. DNS and network providers also handle connection metadata. We have not confirmed which operational or security logs the site operator and MassiveGRID retain, who can access them or how long they are kept. Declining local processing later cannot undo a request already sent.
+
+Help, policy and support links open GitHub, which processes requests under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Public issues and attachments may be visible to anyone. Use invented examples only. The extension does not sell user data or send documents to the maintainer.
 
 ## Limited Use
 
